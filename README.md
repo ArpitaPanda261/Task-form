@@ -43,11 +43,11 @@ idle → pending → retrying → failed
 
 ## Live Demo
 
-https://YOUR_USERNAME.github.io/Task-form
+https://arpitapanda261.github.io/Task-form/
 
 ## Repository
 
-https://github.com/YOUR_USERNAME/Task-form
+https://github.com/ArpitaPanda261/Task-form
 
 ## Run Locally
 
